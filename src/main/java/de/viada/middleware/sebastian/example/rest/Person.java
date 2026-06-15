@@ -1,4 +1,4 @@
-package de.viada.middleware.sebastian.helloworld;
+package de.viada.middleware.sebastian.example.rest;
 
 import java.io.Serializable;
 
