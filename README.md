@@ -1,4 +1,4 @@
-# Example App for Resteady gzip encoded bodies
+# JBoss EAP 8.2 Example App for Resteasy gzip encoded bodies
 ## Build and deploy
 ```
 mvn wildfly:deploy
