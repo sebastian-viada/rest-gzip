@@ -14,7 +14,7 @@ public class PersonManager {
 	private Person person;
 
 	@PostConstruct
-	public void readSystemProperty() {
+	public void initPerson() {
 		person = new Person("Anton");
 		logDog.info("Person created, name is: " + person.getName());
 	}
