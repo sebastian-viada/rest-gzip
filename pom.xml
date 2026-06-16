@@ -11,7 +11,7 @@
 
 	<name>jakartaee-hello-world</name>
 	<description>
-		A very simple rest application".
+		A very simple rest application.
 	</description>
 
 	<properties>
